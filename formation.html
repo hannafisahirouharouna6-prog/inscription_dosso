@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Université de Dosso</title>
+    <link rel="stylesheet" href="style.css"> <!-- ton style existant -->
+    <style>
+        /* Styles spécifiques pour la section filières */
+        .formations-section {
+            background: linear-gradient(to bottom, #1e3a0a, #3d4e17);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .formations-section h2 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: #d67c00;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .formations-section h3 {
+            font-size: 28px;
+            margin-top: 0;
+            color: white;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            margin: 60px auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid #d67c00;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(5px);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+            border-radius: 50%;
+            border: 3px solid #d67c00;
+            background: white;
+        }
+
+        .card h4 {
+            font-size: 24px;
+            color: #d67c00;
+            margin: 15px 0;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .btn-voir-plus {
+            display: inline-block;
+            background: #d67c00;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn-voir-plus:hover {
+            background: #b86a00;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Ton header existant -->
+<header>
+    <div class="logo-container">
+        <img src="logo_udo.png" alt="Logo Université de Dosso">
+        <span class="logo-text">UDO</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a> <!-- Crée ce fichier si besoin -->
+        <a href="formations.html">Formations</a>
+        <a href="specialites.html">Spécialités</a> <!-- Crée si besoin -->
+        <a href="filieres.html">Filières</a> <!-- Ou renomme formations.html en filieres.html -->
+        <a href="contact.html">Contact</a><!-- Crée si besoin -->
+        <a href="login.php">Connexion</a>
+        <a href="inscription.html" class="btn-inscrire">S'inscrire</a>
+    </nav>
+</header>
+
+<!-- Section Filères -->
+<section class="formations-section">
+    <h2>Nos Filières</h2>
+    <h3>Découvrez nos filières ci-dessous</h3>
+
+    <div class="cards-grid">
+
+        <!-- Carte 1 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/communication.png" alt="Communication">
+            <h4>DUT en Communication</h4>
+            <p>Type Bac : A et Série Littéraire</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/cyber-security.png" alt="Cyber Sécurité">
+            <h4>Technologie en Cybersécurité</h4>
+            <p>Type Bac : C, D, E, F Technique et Professionnel</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/online-shop.png" alt="E-commerce">
+            <h4>DUT en Marketing Digital / Économie Numérique</h4>
+            <p>Type Bac : Toute série</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 4 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/laptop.png" alt="Informatique">
+            <h4>DUT en Informatique de Gestion</h4>
+            <p>Type Bac : C, D, E, F Technique et Professionnel</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 5 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/journalist.png" alt="Journaliste">
+            <h4>DUT Journaliste Rédacteur d'Images et de Sons</h4>
+            <p>Type Bac : A et Série Littéraire</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 6 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/multimedia.png" alt="Multimédia">
+            <h4>DUT en Multimédia & Métiers de l'Internet</h4>
+            <p>Type Bac : C, D, E, F Technique et Professionnel</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 7 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/network.png" alt="Réseau">
+            <h4>DUT en Réseau et Télécommunication</h4>
+            <p>Type Bac : C, D, E, F Technique et Professionnel</p>
+            <p>Nombre d'années : 2 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Carte 8 -->
+        <div class="card">
+            <img src="https://img.icons8.com/color/96/000000/environment.png" alt="Environnement">
+            <h4>Licence Fondamentale en Numérisation de l'Environnement</h4>
+            <p>Type Bac : C, D, E, F Technique et Professionnel</p>
+            <p>Nombre d'années : 3 ans</p>
+            <a href="#" class="btn-voir-plus">Voir plus</a>
+        </div>
+
+        <!-- Ajoute-en d'autres si besoin -->
+    </div>
+</section>
+
+<!-- Ton footer si tu en as un -->
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Université de Dosso</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #0f2b0f, #1e3a0a);
+            color: white;
+        }
+        .formations-header {
+            text-align: center;
+            padding: 120px 20px 60px;
+            background: rgba(30, 58, 10, 0.6);
+        }
+        .formations-header h1 {
+            font-size: 48px;
+            color: #d67c00;
+            margin-bottom: 10px;
+        }
+        .formations-header p {
+            font-size: 22px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px 80px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px solid #d67c00;
+            border-radius: 15px;
+            padding: 40px 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+            background: rgba(255, 255, 255, 0.12);
+        }
+        .card img {
+            width: 90px;
+            height: 90px;
+            margin-bottom: 25px;
+            border-radius: 50%;
+            border: 4px solid #d67c00;
+            background: white;
+            padding: 10px;
+        }
+        .card h3 {
+            font-size: 26px;
+            color: #d67c00;
+            margin: 15px 0;
+        }
+        .card .diplome-type {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .card .duree {
+            font-size: 16px;
+            color: #aaa;
+        }
+        .btn-voir-plus {
+            display: inline-block;
+            background: #d67c00;
+            color: white;
+            padding: 12px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 25px;
+            transition: background 0.3s;
+        }
+        .btn-voir-plus:hover {
+            background: #b86a00;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo-container">
+        <img src="logo_udo.png" alt="Logo Université de Dosso">
+        <span class="logo-text">UDO</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="formations.html">Formations</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.php">Connexion</a>
+    </nav>
+</header>
+
+<div class="formations-header">
+    <h1>Nos Formations</h1>
+    <p>Découvrez l'ensemble des filières et spécialités proposées par l'Université de Dosso</p>
+</div>
+
+<div class="cards-grid">
+
+    <!-- Carte DUT Communication -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/communication.png" alt="Communication">
+        <h3>DUT en Communication</h3>
+        <p class="diplome-type">Type Bac : A et Série Littéraire</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Technologie en Cybersécurité -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/cyber-security.png" alt="Cybersécurité">
+        <h3>Technologie en Cybersécurité</h3>
+        <p class="diplome-type">Type Bac : C, D, E, F Technique et Professionnel</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Marketing Digital -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/online-shop.png" alt="Marketing Digital">
+        <h3>DUT en Marketing Digital / Économie Numérique</h3>
+        <p class="diplome-type">Type Bac : Toute série</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Informatique de Gestion -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/laptop.png" alt="Informatique">
+        <h3>DUT en Informatique de Gestion</h3>
+        <p class="diplome-type">Type Bac : C, D, E, F Technique et Professionnel</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Journalisme -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/journalist.png" alt="Journalisme">
+        <h3>DUT Journaliste Rédacteur d'Images et de Sons</h3>
+        <p class="diplome-type">Type Bac : A et Série Littéraire</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Multimédia -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/multimedia.png" alt="Multimédia">
+        <h3>DUT en Multimédia & Métiers de l'Internet</h3>
+        <p class="diplome-type">Type Bac : C, D, E, F Technique et Professionnel</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Réseau et Télécommunication -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/network.png" alt="Réseau">
+        <h3>DUT en Réseau et Télécommunication</h3>
+        <p class="diplome-type">Type Bac : C, D, E, F Technique et Professionnel</p>
+        <p class="duree">Durée : 2 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+    <!-- Carte Numérisation de l'Environnement -->
+    <div class="card">
+        <img src="https://img.icons8.com/color/96/environment.png" alt="Environnement">
+        <h3>Licence Fondamentale en Numérisation de l'Environnement</h3>
+        <p class="diplome-type">Type Bac : C, D, E, F Technique et Professionnel</p>
+        <p class="duree">Durée : 3 ans</p>
+        <a href="#" class="btn-voir-plus">Voir plus</a>
+    </div>
+
+</div>
+
+</body>
+</html>

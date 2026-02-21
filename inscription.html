@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Université de Dosso</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { margin:0; font-family:Arial, sans-serif; background: linear-gradient(to bottom, #0f2b0f, #1e3a0a); color:#fff; }
+        .container { max-width:720px; margin:60px auto; background: rgba(30,58,10,0.95); padding:30px; border-radius:12px; }
+        h2 { color:#d67c00; text-align:center }
+        label { display:block; margin-top:12px; color:#ccc; font-weight:bold }
+        input, select { width:100%; padding:10px; margin-top:6px; border-radius:8px; border:none; background: rgba(255,255,255,0.08); color:white }
+        button { margin-top:18px; width:100%; padding:12px; border:none; border-radius:8px; background:#d67c00; color:white; font-weight:bold }
+        .info { background: rgba(144,238,144,0.08); color:#90EE90; padding:10px; border-radius:8px; margin-bottom:12px; }
+        .error { background: rgba(255,100,100,0.08); color:#FF6464; padding:10px; border-radius:8px; margin-bottom:12px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Inscription Étudiant</h2>
+    <div id="message" class="info" style="display:none"></div>
+    <form id="inscription-form" action="inscription_traitement.php" method="POST" enctype="multipart/form-data">
+        <label>Nom</label>
+        <input type="text" name="nom" required>
+
+        <label>Prénom</label>
+        <input type="text" name="prenom" required>
+
+        <label>Date de naissance</label>
+        <input type="date" name="date_naissance" required>
+
+        <label>Sexe</label>
+        <select name="sexe" required>
+            <option value="">Sélectionner</option>
+            <option>Masculin</option>
+            <option>Féminin</option>
+        </select>
+
+        <label>Téléphone</label>
+        <input type="tel" name="telephone" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Filière</label>
+        <select id="filiere" name="filiere" required>
+            <option value="">Chargement des filières...</option>
+        </select>
+
+        <label>Niveau</label>
+        <select name="niveau" required>
+            <option>L1</option>
+            <option>L2</option>
+            <option>L3</option>
+            <option>M1</option>
+            <option>M2</option>
+        </select>
+
+        <label>Document (PDF - max 2 Mo)</label>
+        <input type="file" name="document" accept="application/pdf" required>
+
+        <label>Photo (JPG/PNG - max 2 Mo)</label>
+        <input type="file" name="photo" accept="image/*" required>
+
+        <label>Combien font 5 + 3 ? (anti-robot)</label>
+        <input type="text" name="anti_spam" required>
+
+        <button type="submit">Valider mon inscription</button>
+    </form>
+</div>
+
+<script>
+async function loadFilieres() {
+    const sel = document.getElementById('filiere');
+    const msg = document.getElementById('message');
+    try {
+        const res = await fetch('get_filieres.php');
+        const data = await res.json();
+        sel.innerHTML = '';
+        if (data.success && Array.isArray(data.filieres) && data.filieres.length > 0) {
+            const opt = document.createElement('option'); opt.value=''; opt.textContent='Sélectionner une filière'; sel.appendChild(opt);
+            data.filieres.forEach(f => {
+                const o = document.createElement('option'); o.value = f.id; o.textContent = f.nom; sel.appendChild(o);
+            });
+            msg.style.display = 'block'; msg.className = 'info'; msg.textContent = `✓ ${data.filieres.length} filière(s) disponible(s)`;
+        } else {
+            sel.innerHTML = '<option value="">Aucune filière trouvée</option>';
+            msg.style.display = 'block'; msg.className = 'error'; msg.textContent = data.error || 'Aucune filière trouvée.';
+        }
+    } catch (e) {
+        sel.innerHTML = '<option value="">Erreur de chargement</option>';
+        msg.style.display = 'block'; msg.className = 'error'; msg.textContent = 'Erreur réseau: ' + e.message;
+    }
+}
+
+document.addEventListener('DOMContentLoaded', loadFilieres);
+</script>
+
+</body>
+</html>

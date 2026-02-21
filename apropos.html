@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Université de Dosso</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #0f2b0f, #1e3a0a);
+            color: white;
+        }
+        .apropos-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 100px 20px 60px;
+        }
+        .header-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .header-title h1 {
+            font-size: 48px;
+            color: #d67c00;
+            margin-bottom: 20px;
+        }
+        .header-title p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+        }
+        .section-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(214, 124, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .section-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+        .section-card h2 {
+            color: #d67c00;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .section-card p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+        .mission {
+            text-align: center;
+            font-style: italic;
+            font-size: 22px;
+            margin: 60px 0;
+            color: #ccc;
+        }
+        .footer-note {
+            text-align: center;
+            margin-top: 80px;
+            font-size: 16px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Ton header existant -->
+<header>
+    <div class="logo-container">
+        <img src="logo_udo.png" alt="Logo Université de Dosso">
+        <span class="logo-text">UDO</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="formations.html">Formations</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.php">Connexion</a>
+    </nav>
+</header>
+
+<div class="apropos-container">
+    <div class="header-title">
+        <h1>À propos de l'Université de Dosso</h1>
+        <p>L'Université de Dosso (UDO) est une institution publique d'enseignement supérieur et de recherche, créée pour former des cadres compétents et contribuer au développement socio-économique du Niger.</p>
+    </div>
+
+    <div class="sections">
+        <div class="section-card">
+            <h2>Notre Histoire</h2>
+            <p>L'Université de Dosso a été créée en 2011 par décret présidentiel. Elle s'est rapidement imposée comme un pôle d'excellence dans les domaines des sciences agronomiques, des lettres et sciences humaines, des sciences de la santé, des sciences économiques et juridiques.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>Nos Valeurs</h2>
+            <p>Excellence académique, Innovation, Ouverture, Responsabilité sociale et durabilité, Équité et inclusion sont au cœur de notre mission.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>Notre Mission</h2>
+            <p>Former des citoyens responsables, compétents et engagés, produire des savoirs innovants et contribuer au développement durable du Niger et de l'Afrique.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>Nos Chiffres Clés</h2>
+            <p>Plus de 5 000 étudiants<br>6 facultés principales<br>Plus de 200 enseignants-chercheurs<br>Partenariats avec plus de 30 universités internationales</p>
+        </div>
+    </div>
+
+    <div class="mission">
+        "L'éducation est l'arme la plus puissante pour changer le monde." – Nelson Mandela
+    </div>
+
+    <div class="footer-note">
+        © Université de Dosso – Tous droits réservés
+    </div>
+</div>
+
+</body>
+</html>

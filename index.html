@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Université de Dosso - Portail Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="logo_udo.png" alt="Logo Université de Dosso">
+        <span class="logo-text">UDO</span>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a> <!-- Crée ce fichier si besoin -->
+        <a href="formations.html">Formations</a>
+        <a href="specialites.html">Spécialités</a> <!-- Crée si besoin -->
+        <a href="filieres.html">Filières</a> <!-- Ou renomme formations.html en filieres.html -->
+        <a href="contact.html">Contact</a> <!-- Crée si besoin -->
+        <a href="login.php">Connexion</a>
+        <a href="inscription.html" class="btn-inscrire">S'inscrire</a>
+    </nav>
+</header>
+
+<main>
+    <div class="container">
+        <h2>Bienvenue à l'Université de Dosso</h2>
+        <p style="text-align:center; font-size:18px; line-height:1.6;">
+            Portail officiel d'inscription en ligne des étudiants.<br>
+            Rejoignez notre communauté académique d'excellence.
+        </p>
+        <a href="inscription.html"><button class="btn-primary">Démarrer mon inscription</button></a>
+        <button class="btn-secondary" onclick="alert('Contactez le service scolarité pour toute assistance.')">Besoin d'aide ?</button>
+    </div>
+</main>
+<div style="margin:20px 0; text-align:center;">
+    <p><strong>Total inscrits :</strong> <?= $total ?></p>
+    <p><strong>En attente :</strong> <?= $attente ?> | <strong>Validés :</strong> <?= $valide ?></p>
+</div>
+</body>
+</html>
